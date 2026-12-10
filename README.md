@@ -1,0 +1,2 @@
+# plataform-nexos
+ Compatibilidad Multiplataforma
